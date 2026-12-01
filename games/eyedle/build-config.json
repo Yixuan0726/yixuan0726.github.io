@@ -1,36 +1,36 @@
 {
-  "loader": "./Build/unity-web-output.loader.js?v=82ce799313396b9b",
-  "dataUrl": "./Build/unity-web-output.data?v=82ce799313396b9b",
-  "frameworkUrl": "./Build/unity-web-output.framework.js?v=82ce799313396b9b",
-  "codeUrl": "./Build/unity-web-output.wasm?v=82ce799313396b9b",
+  "loader": "./Build/unity-web-output.loader.js?v=895ebbefd155649f",
+  "dataUrl": "./Build/unity-web-output.data?v=895ebbefd155649f",
+  "frameworkUrl": "./Build/unity-web-output.framework.js?v=895ebbefd155649f",
+  "codeUrl": "./Build/unity-web-output.wasm?v=895ebbefd155649f",
   "streamingAssetsUrl": "./StreamingAssets",
   "companyName": "DefaultCompany",
   "productName": "EyeDle",
-  "productVersion": "0.1.0.82ce799313396b9b",
-  "buildId": "82ce799313396b9b",
+  "productVersion": "0.1.0.895ebbefd155649f",
+  "buildId": "895ebbefd155649f",
   "chunkedAssets": {
-    "./Build/unity-web-output.data?v=82ce799313396b9b": {
+    "./Build/unity-web-output.data?v=895ebbefd155649f": {
       "parts": [
-        "./Build/unity-web-output.data.part00.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.data.part01.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.data.part02.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.data.part03.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.data.part04.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.data.part05.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.data.part06.bin?v=82ce799313396b9b"
+        "./Build/unity-web-output.data.part00.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.data.part01.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.data.part02.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.data.part03.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.data.part04.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.data.part05.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.data.part06.bin?v=895ebbefd155649f"
       ],
       "bytes": 107824827,
       "sha256": "a936f2edafd4b14280445379188b6e8d3a8cffe0e822ffead7ce6efb2adb5199",
       "contentType": "application/octet-stream"
     },
-    "./Build/unity-web-output.wasm?v=82ce799313396b9b": {
+    "./Build/unity-web-output.wasm?v=895ebbefd155649f": {
       "parts": [
-        "./Build/unity-web-output.wasm.part00.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.wasm.part01.bin?v=82ce799313396b9b",
-        "./Build/unity-web-output.wasm.part02.bin?v=82ce799313396b9b"
+        "./Build/unity-web-output.wasm.part00.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.wasm.part01.bin?v=895ebbefd155649f",
+        "./Build/unity-web-output.wasm.part02.bin?v=895ebbefd155649f"
       ],
-      "bytes": 47372214,
-      "sha256": "9728a4fb62ac507952a9b0e354a6ef31dfc1cc2167b16f027ea6cfdcb63daff9",
+      "bytes": 47371888,
+      "sha256": "144fe34eb645b56f54a67a00fb935afa314d1aa1d79390168144db11370c2b62",
       "contentType": "application/wasm"
     }
   }
